@@ -4,10 +4,11 @@
 
 This repository contains the code for a simulation method to evaluate the impact of biological and analytical variation on the prediction uncertainty of categorical prediction models.
 
-The code accompanies the journal article:
-"Unraveling uncertainty: The impact of biological and analytical variation on the prediction uncertainty of categorical prediction models",
+The code accompanies the journal article: [Unraveling uncertainty: The impact of biological and analytical variation on the prediction uncertainty of categorical prediction models](https://doi.org/10.1093/jalm/jfae115),
 
-which has been published in: [to be filled in].
+which has been published in: The Journal of Applied Laboratory Medicine.
+
+Full journal article citation: Martens RJH, van Doorn WPTM, Leers MPG, Meex SJR, Helmich F. Unraveling Uncertainty: The Impact of Biological and Analytical Variation on the Prediction Uncertainty of Categorical Prediction Models. J Appl Lab Med. 2025 Mar 3;10(2):339-351. doi: 10.1093/jalm/jfae115. PMID: 39499535.
 
 ## Repository structure:
 The structure of this repository resembles that of the RStudio Project that was used to perform the simulations described in the article. The data used in the article are only available upon reasonable request. However, using the same project structure, the code may be used to evaluate alternative models or alternative datasets or both. 
